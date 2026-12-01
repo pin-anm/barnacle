@@ -11,7 +11,7 @@ Project pertama di folder ini akan tumbuh jadi portofolio.
 
 ## Roadmap
 
-- [ ] **Fase 0** — Setup: Node, Git, VS Code, commit pertama
+- [x] **Fase 0** — Setup: Node, Git, VS Code, commit pertama
 - [ ] **Fase 1** — HTML, CSS, JavaScript dasar (4 minggu)
 - [ ] **Fase 2** — JS lanjutan + Node.js + REST API (4 minggu)
 - [ ] **Fase 3** — React + TypeScript (4 minggu)
