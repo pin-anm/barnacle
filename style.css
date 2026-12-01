@@ -1,0 +1,53 @@
+/* Setiap aturan di bawah punya selector (target) dan deklarasi (properti: nilai). */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 24px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background: #f7f7f5;
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.nama {
+  color: #2563eb;
+}
+
+.tagline {
+  color: #666;
+  margin-top: 0;
+}
+
+section {
+  margin-top: 32px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.875rem;
+  color: #888;
+}

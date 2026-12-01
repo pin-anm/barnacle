@@ -1,0 +1,11 @@
+# Dependensi (nanti dipakai saat belajar Node.js)
+node_modules/
+
+# File environment / rahasia
+.env
+.env.local
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
